@@ -45,10 +45,10 @@ Use your board's pins (or your Wi-Fi).
 
 ## Catalog
 - Components:
-  - `relay_link`: [folder](https://github.com/p1ngb4ck/esphome-relay-link/tree/main/esphome/components/relay_link),
+  - `relay_link`: [folder](https://github.com/p1ngb4ck/esphome-relay-link/tree/main/components/relay_link),
     [configuration](CONFIGURATION.md#relay_link)
   - `fixed_containers`:
-    [folder](https://github.com/p1ngb4ck/esphome-relay-link/tree/main/esphome/components/fixed_containers),
+    [folder](https://github.com/p1ngb4ck/esphome-relay-link/tree/main/components/fixed_containers),
     [configuration](CONFIGURATION.md#fixed_containers-for-component-authors)
 - Branches:
   - [`main`](https://github.com/p1ngb4ck/esphome-relay-link/tree/main): the whole topic
@@ -133,7 +133,7 @@ Everyone this project builds on: [ATTRIBUTIONS.md](https://github.com/p1ngb4ck/e
 
 ## Branch structure
 
-Each `pr/` branch holds one part of this topic on top of upstream and says in its `BRANCH.md` what it is based on.
+Every branch holds only this topic's components in `components/` (for `external_components`); the ESPHome core and every other component come from the installed ESPHome or from the topic repos named above. Each `pr/` branch holds one part of this topic and says in its `BRANCH.md` what it is based on.
 `main` holds all of them. The same base information as the table under "Branches".
 
 | Branch | Based on |
